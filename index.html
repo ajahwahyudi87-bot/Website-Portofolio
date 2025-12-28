@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Wahyudi</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top,
+              rgba(0, 191, 255, 0.8) 0%,   /* biru glow */
+              rgba(47, 78, 132, 0.9) 50%,      /* hitam */
+              rgba(83, 126, 155, 0.8) 100%); /* putih */
+  color: #fff;
+  overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px;
+      position: relative;
+      animation: fadeInDown 2s ease;
+    }
+
+    header img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      box-shadow: 0 0 30px rgba(255,255,255,0.6);
+      animation: pulse 3s infinite;
+    }
+
+    header h1 {
+      margin-top: 20px;
+      font-size: 2.5em;
+      letter-spacing: 2px;
+      animation: glowText 2s infinite alternate;
+    }
+    header h3 {
+      margin-top: 10px;
+      font-size: 1em;
+      letter-spacing: 1px;
+      animation: glowText 2s infinite alternate;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      background: #fff;
+      left: 0;
+      bottom: -5px;
+      transition: 0.4s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 80px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      animation: fadeInUp 2s ease;
+    }
+
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    section h2::before {
+      content: '';
+      position: absolute;
+      width: 50px;
+      height: 5px;
+      background: #fff;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      animation: slideBar 2s infinite alternate;
+    }
+
+    section p, section ul {
+      max-width: 600px;
+      text-align: center;
+      line-height: 1.6;
+      animation: fadeIn 3s ease;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    ul li {
+      margin: 10px 0;
+      padding: 10px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 10px;
+      transition: transform 0.4s, background 0.4s;
+    }
+
+    ul li:hover {
+      transform: scale(1.05);
+      background: rgba(255,255,255,0.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: rgba(0,0,0,0.3);
+      animation: fadeInUp 2s ease;
+    }
+
+    footer a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #ffd700;
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes pulse {
+      0% {box-shadow: 0 0 20px rgba(255,255,255,0.4);}
+      50% {box-shadow: 0 0 40px rgba(255,255,255,0.8);}
+      100% {box-shadow: 0 0 20px rgba(255,255,255,0.4);}
+    }
+
+    @keyframes glowText {
+      from {text-shadow: 0 0 10px #fff;}
+      to {text-shadow: 0 0 30px #ffd700;}
+    }
+
+    @keyframes slideBar {
+      from {width: 50px;}
+      to {width: 150px;}
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <div class="profile-container">
+  <div class="profile-flip">
+    <div class="profile-front">
+      <img src="img/IMG_6033 (1).jpg" alt="Foto Depan Wahyudi">
+    </div>
+    <div class="profile-back">
+      <img src="img/foto2 (1).jpg" alt="Foto Belakang Wahyudi">
+    </div>
+  </div>
+</div>
+<h1>Halo, Saya Wahyudi</h1>
+<h3>Sistem Informasi - 05SISE003</h3>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Saya adalah seorang business analyst dan web developer yang suka menggabungkan IT, audit, dan strategi bisnis. Passion saya ada di pengembangan sistem, analisis data, dan digital transformation. </p>
+    <p>Saya selalu berusaha menghubungkan teori dengan praktik nyata, sehingga setiap solusi yang saya rancang tidak hanya kuat secara teknis tetapi juga relevan bagi kebutuhan bisnis. Fokus saya adalah menciptakan sistem yang efisien, aman, dan berorientasi pada nilai tambah, baik melalui penerapan standar audit seperti COBIT dan ISO 27001 maupun dengan memanfaatkan teknologi web yang modern. Dengan pendekatan analitis dan kreatif, saya melihat digital transformation bukan sekadar adopsi teknologi, melainkan strategi menyeluruh untuk meningkatkan daya saing, memperkuat proses bisnis, dan membuka peluang baru bagi organisasi.
+</p>
+  </section>
+
+  <section id="projects">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+    
+    <!-- Project 1 -->
+<div class="project-card">
+  <img src="img/wms.png" alt="Warehouse Management System">
+  <h3>Warehouse Management System</h3>
+  <p>Sistem dengan login & export fitur untuk manajemen gudang.</p>
+  <!-- Hanya satu tombol -->
+  <button class="detail-btn" data-target="#modal1">Lihat Detail</button>
+</div>
+
+<!-- Project 2 -->
+<div class="project-card">
+  <img src="img/crm.png" alt="CRM Dashboard">
+  <h3>CRM Dashboard</h3>
+  <p>Dashboard interaktif untuk customer retention dan analisis data.</p>
+  <!-- Hanya satu tombol -->
+  <button class="detail-btn" data-target="#modal2">Lihat Detail</button>
+</div>
+
+<!-- Project 3 -->
+<div class="project-card">
+  <img src="img/bussines.jpg" alt="Business Intelligence">
+  <h3>Business Intelligence</h3>
+  <p>Visualisasi data dengan Excel & Web untuk pengambilan keputusan.</p>
+  <!-- Hanya satu tombol -->
+  <button class="detail-btn" data-target="#modal3">Lihat Detail</button>
+</div>
+</section>
+
+<!-- Modal Project 1 -->
+<div id="modal1" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Warehouse Management System</h2>
+    <p>Sistem ini dirancang untuk mempermudah pengelolaan stok gudang dengan menyediakan fitur login multi-role agar setiap pengguna memiliki akses sesuai tugasnya, kemampuan export data ke Excel atau PDF untuk memudahkan pembuatan laporan, serta dashboard monitoring real-time yang menampilkan kondisi persediaan secara langsung sehingga manajemen dapat mengambil keputusan cepat dan akurat.</p>
+  </div>
+</div>
+
+<!-- Modal Project 2 -->
+<div id="modal2" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>CRM Dashboard</h2>
+    <p>CRM Dashboard dirancang untuk menyajikan informasi pelanggan secara terpusat sehingga tim dapat melihat riwayat interaksi, tingkat kepuasan, dan peluang penjualan, sekaligus menyediakan analisis retensi untuk mengetahui pelanggan yang berisiko berhenti serta mendukung strategi marketing berbasis data agar kampanye lebih tepat sasaran dan meningkatkan loyalitas pelanggan.</p>
+  </div>
+</div>
+
+<!-- Modal Project 3 -->
+<div id="modal3" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Business Intelligence</h2>
+    <p>BI System ini memudahkan perusahaan memahami data dengan cara yang lebih jelas melalui grafik dan dashboard interaktif, sehingga tren bisnis, performa penjualan, maupun efisiensi operasional dapat terlihat secara langsung, dan manajemen bisa mengambil keputusan strategis dengan cepat berdasarkan informasi yang akurat.
+</p>
+  </div>
+</div>
+
+  <section id="contact">
+  <h2>Contact Me</h2>
+  <p>Silakan isi form di bawah untuk menghubungi saya:</p>
+  
+  <form action="#" method="post" class="contact-form">
+    <div class="form-group">
+      <label for="name"><i class="fa fa-user"></i> Nama Lengkap</label><br>
+      <input type="text" id="name" name="name" placeholder="Masukkan nama lengkap" required>
+    </div>
+    
+    <div class="form-group">
+      <label for="email"><i class="fa fa-envelope"></i> Email</label><br>
+      <input type="email" id="email" name="email" placeholder="Masukkan email" required>
+    </div>
+    
+    <div class="form-group">
+      <label for="message"><i class="fa fa-comment"></i> Pesan</label><br>
+      <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+    </div>
+    
+    <button type="submit"><i class="fa fa-paper-plane"></i> Kirim</button>
+  </form>
+</section>
+<script>
+  // Ambil semua tombol detail
+  const detailBtns = document.querySelectorAll(".detail-btn");
+  const modals = document.querySelectorAll(".modal");
+  const closes = document.querySelectorAll(".close");
+
+  // Event klik tombol detail
+  detailBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const target = document.querySelector(btn.dataset.target);
+      target.style.display = "block";
+    });
+  });
+
+  // Event klik tombol close
+  closes.forEach(close => {
+    close.addEventListener("click", () => {
+      close.parentElement.parentElement.style.display = "none";
+    });
+  });
+
+  // Klik luar modal untuk menutup
+  window.addEventListener("click", (e) => {
+    modals.forEach(modal => {
+      if (e.target === modal) {
+        modal.style.display = "none";
+      }
+    });
+  });
+</script>
+</body>
+</html>
